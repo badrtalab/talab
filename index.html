@@ -6,7 +6,8 @@
 <title>Talab | التعلب المعلم</title>
 <style>
 :root{--orange:#f47721;--deep:#c94e12;--ink:#28231f;--muted:#81766d;--cream:#fff8f0;--line:#f0e4d8;--green:#25865a;--shadow:0 16px 45px #8b4b1b12}*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fffaf4,#fff 52%);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0 22px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;color:var(--deep)}.brand-mark{width:44px;height:44px;border-radius:15px;background:#ffead8;display:grid;place-items:center;font-size:27px}.top-actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:13px;padding:12px 17px;font-weight:800;background:var(--orange);color:white;box-shadow:0 5px 14px #f4772130}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}.btn.light{background:white;color:var(--deep);border:1px solid var(--line);box-shadow:none}.btn.dark{background:#322820}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center;background:linear-gradient(125deg,#fff0df,#fffaf5);border:1px solid #f7dfc9;border-radius:28px;padding:30px;box-shadow:var(--shadow)}.eyebrow{color:var(--deep);font-weight:900;font-size:13px;letter-spacing:.4px}.hero h1{font-size:clamp(30px,5vw,51px);line-height:1.2;margin:10px 0}.hero p{color:#695d54;line-height:1.9;font-size:16px;max-width:570px}.mascot{display:grid;place-items:center;min-height:220px}.mascot svg{width:min(100%,270px);filter:drop-shadow(0 16px 15px #b85c2b20)}.section{margin-top:28px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section h2{font-size:22px;margin:0}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:19px;box-shadow:var(--shadow)}.stat{display:flex;align-items:center;gap:12px}.stat-icon{width:43px;height:43px;border-radius:14px;background:#fff0e2;display:grid;place-items:center;font-size:22px}.stat strong{font-size:24px;display:block}.stat small{color:var(--muted)}.game{max-width:760px;margin:auto}.game-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.pill{background:#fff0e2;color:var(--deep);padding:7px 11px;border-radius:999px;font-size:12px;font-weight:800}.formula{direction:ltr;text-align:center;background:#29231f;color:#ffe1b8;border-radius:14px;padding:14px;margin:18px 0;font:600 16px ui-monospace,monospace}.question{font-size:clamp(22px,4vw,32px);font-weight:900;text-align:center;padding:12px;direction:ltr;letter-spacing:1px}.answer-row{display:flex;gap:9px;max-width:460px;margin:16px auto}.answer-row input,.field input{width:100%;border:1px solid #e8d9cb;background:#fffdfa;border-radius:13px;padding:14px;outline:none}.answer-row input:focus,.field input:focus{border-color:var(--orange);box-shadow:0 0 0 3px #f477211c}.feedback{text-align:center;min-height:28px;font-weight:800}.feedback.ok{color:var(--green)}.feedback.no{color:#c14e32}.game-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.profile{display:flex;align-items:center;gap:14px}.avatar{width:64px;height:64px;border-radius:22px;background:#ffe8d2;display:grid;place-items:center;font-size:38px;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover}.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.badge{background:#fff6e9;border:1px solid #f4dfc5;border-radius:12px;padding:9px 11px;font-size:12px}.footer{text-align:center;color:#978a80;padding:34px 10px 20px;font-size:12px}.modal{position:fixed;inset:0;background:#21170f77;display:none;place-items:center;padding:18px;z-index:5}.modal.show{display:grid}.dialog{background:white;border-radius:23px;padding:24px;width:min(100%,430px);box-shadow:0 20px 70px #0003}.dialog h2{margin-top:0}.field{margin:13px 0}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.dialog-actions{display:grid;gap:9px}.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#29231f;color:white;padding:12px 18px;border-radius:13px;display:none;z-index:8}.toast.show{display:block}@media(max-width:760px){.hero{grid-template-columns:1fr;padding:22px}.mascot{min-height:130px;grid-row:1}.mascot svg{width:165px}.grid{grid-template-columns:1fr}.top{align-items:flex-start}.top-actions{flex-wrap:wrap;justify-content:flex-end}.wrap{padding:15px}.answer-row{flex-direction:column}.game-top{align-items:flex-start;flex-wrap:wrap}}
-</style></head>
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
 <body><div class="wrap">
 <header class="top"><div class="brand"><span class="brand-mark">🦊</span><span>Talab</span></div><div class="top-actions"><span id="hello" class="muted">أهلاً بك في عالم التحديات</span><button class="btn light" id="loginBtn">دخول / حساب جديد</button><button class="btn hidden" id="profileBtn">ملفي 🐾</button></div></header>
 <section class="hero"><div><div class="eyebrow">تعلّم • فكّر • اجمع الإنجازات</div><h1>مستعد تشغّل عقلك؟ 🧠</h1><p>أنا التعلب المعلّم! هقدّم لك ألغازًا ذكية تتولد كل مرة، وهساعدك بالتلميحات. كل إجابة صحيحة تقرّبك من إنجاز جديد.</p><button class="btn" onclick="document.getElementById('challenge').scrollIntoView({behavior:'smooth'})">ابدأ التحدي ←</button></div><div class="mascot" aria-label="التعلب المعلم"><svg viewBox="0 0 260 230" role="img"><path d="M40 95Q17 16 44 17Q88 34 111 78Q130 70 149 78Q174 34 216 17Q244 17 220 95Q247 128 230 171Q208 218 130 220Q52 218 30 171Q13 128 40 95Z" fill="#f47721"/><path d="M47 83Q37 34 52 36Q78 48 97 83Z M213 83Q223 34 208 36Q182 48 163 83Z" fill="#ffc27b"/><ellipse cx="91" cy="132" rx="9" ry="14" fill="#38291f"/><ellipse cx="169" cy="132" rx="9" ry="14" fill="#38291f"/><ellipse cx="130" cy="166" rx="18" ry="13" fill="#38291f"/><path d="M119 180Q130 191 141 180" fill="none" stroke="#38291f" stroke-width="4" stroke-linecap="round"/><path d="M78 164L47 157M79 177L47 179M182 164L213 157M181 177L213 179" stroke="#38291f" stroke-width="4" stroke-linecap="round"/></svg></div></section>
@@ -14,16 +15,123 @@
 <section class="section" id="challenge"><div class="game card"><div class="game-top"><div><h2>تحدّي التعلب اليومي</h2><span class="muted">حل النمط واكتب الرقم التالي</span></div><span class="pill" id="level">المستوى 1</span></div><div class="formula" id="formula">f(n) = f(n−1) + d</div><div class="question" id="question">2 ، 4 ، 6 ، 8 ، ؟</div><div class="answer-row"><input id="answer" type="number" inputmode="numeric" placeholder="اكتب الإجابة" aria-label="إجابتك"><button class="btn" id="checkBtn">تحقّق ✓</button></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="game-actions"><button class="btn light" id="hintBtn">💡 تلميح</button><button class="btn dark" id="skipBtn">لغز جديد ↻</button></div></div></section>
 <section class="section"><div class="card"><div class="profile"><div class="avatar" id="avatarView">🐱</div><div><h2 id="profileName">ضيف Talab</h2><div class="muted">ملفك وإنجازاتك</div></div><button class="btn light" id="editProfile" style="margin-right:auto">تخصيص الصورة</button></div><div class="badges" id="badges"><span class="badge">🌱 البداية — أول خطوة</span></div></div></section>
 <div class="footer">Talab · Designed by Badr Ahmed Talab · نسخة تجريبية تعليمية</div></div>
-<div class="modal" id="authModal"><div class="dialog"><h2>أهلاً بك في Talab 🦊</h2><p class="muted">أنشئ ملفًا محليًا لحفظ تقدمك على هذا الجهاز.</p><div class="field"><label for="userName">اسمك</label><input id="userName" placeholder="اكتب اسمك"></div><div class="field"><label for="userEmail">البريد الإلكتروني (اختياري)</label><input id="userEmail" type="email" placeholder="name@example.com"></div><div class="dialog-actions"><button class="btn" id="saveAccount">متابعة بالبريد / كضيف</button><button class="btn light" id="googleDemo">المتابعة باستخدام Google</button><button class="btn light" id="closeAuth">إغلاق</button></div><p class="muted">تنبيه: تسجيل Google والبريد هنا واجهة تجريبية فقط؛ لا يتم إنشاء حساب حقيقي أو إرسال بيانات.</p></div></div>
-<div class="modal" id="profileModal"><div class="dialog"><h2>تخصيص قطتك 🐾</h2><div class="field"><label for="newName">اسم الملف</label><input id="newName" maxlength="24" placeholder="اسمك"></div><div class="field"><label>اختر صورة رمزية</label><div class="game-actions" id="avatarChoices"><button class="btn light">🐱</button><button class="btn light">🦊</button><button class="btn light">🐈</button><button class="btn light">😺</button><button class="btn light">🐯</button></div></div><div class="field"><label for="avatarUpload">أو ارفع صورة من جهازك</label><input id="avatarUpload" type="file" accept="image/*"></div><div class="dialog-actions"><button class="btn" id="saveProfile">حفظ التعديلات</button><button class="btn light" id="closeProfile">إغلاق</button></div></div></div><div class="toast" id="toast"></div>
+<div class="modal" id="authModal"><div class="dialog"><h2>أهلاً بك في Talab 🦊</h2><p class="muted">سجّل الدخول أو أنشئ حسابًا لحفظ تقدمك على حسابك.</p><div class="field"><label for="userName">اسمك</label><input id="userName" placeholder="اكتب اسمك"></div><div class="field"><label for="userEmail">البريد الإلكتروني</label><input id="userEmail" type="email" autocomplete="email" placeholder="name@example.com" required></div><div class="field"><label for="userPassword">كلمة المرور</label><input id="userPassword" type="password" autocomplete="current-password" minlength="6" placeholder="6 أحرف على الأقل" required></div><div class="dialog-actions"><button class="btn" id="saveAccount">إنشاء حساب بالبريد</button><button class="btn light" id="emailLogin">تسجيل الدخول بالبريد</button><button class="btn light" id="googleDemo">المتابعة باستخدام Google</button><button class="btn light" id="closeAuth">إغلاق</button></div><p class="muted" id="authMessage" aria-live="polite">قد تحتاج إلى تأكيد بريدك الإلكتروني قبل تسجيل الدخول.</p></div></div>
+<div class="modal" id="profileModal"><div class="dialog"><h2>تخصيص قطتك 🐾</h2><div class="field"><label for="newName">اسم الملف</label><input id="newName" maxlength="24" placeholder="اسمك"></div><div class="field"><label>اختر صورة رمزية</label><div class="game-actions" id="avatarChoices"><button class="btn light">🐱</button><button class="btn light">🦊</button><button class="btn light">🐈</button><button class="btn light">😺</button><button class="btn light">🐯</button></div></div><div class="field"><label for="avatarUpload">أو ارفع صورة من جهازك</label><input id="avatarUpload" type="file" accept="image/*"></div><div class="dialog-actions"><button class="btn" id="saveProfile">حفظ التعديلات</button><button class="btn light" id="logoutBtn">تسجيل الخروج</button><button class="btn light" id="closeProfile">إغلاق</button></div></div></div><div class="toast" id="toast"></div>
 <script>
-const $=id=>document.getElementById(id);const defaults={name:"",email:"",avatar:"🐱",photo:"",points:0,solved:0,streak:0,level:1};let user={...defaults,...JSON.parse(localStorage.getItem("talab-user")||"{}")};let puzzle={answer:10,hint:"النمط يزيد بمقدار 2 كل مرة."};let chosenAvatar=user.avatar;
-function save(){localStorage.setItem("talab-user",JSON.stringify(user));render()}
-function render(){$("points").textContent=user.points;$("solved").textContent=user.solved;$("streak").textContent=user.streak;$("level").textContent="المستوى "+user.level;$("hello").textContent=user.name?"أهلاً، "+user.name+" 👋":"أهلاً بك في عالم التحديات";$("loginBtn").classList.toggle("hidden",!!user.name);$("profileBtn").classList.toggle("hidden",!user.name);$("profileName").textContent=user.name||"ضيف Talab";$("avatarView").innerHTML=user.photo?'<img alt="صورة الملف الشخصي" src="'+user.photo+'">':user.avatar;$("badges").innerHTML=(user.solved>=1?'<span class="badge">🏅 حلّال الألغاز — أول لغز</span>':'<span class="badge">🌱 البداية — أول خطوة</span>')+(user.solved>=10?'<span class="badge">🧠 عقل لامع — 10 ألغاز</span>':'')+(user.streak>=5?'<span class="badge">🔥 سلسلة ذهبية — 5 متتالية</span>':'')+(user.points>=100?'<span class="badge">💎 جامع النقاط — 100 نقطة</span>':'')}
-function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2300)}
+const $=id=>document.getElementById(id);
+const SUPABASE_URL="https://rwwqorcdghspjtkyerpa.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY="sb_publishable_yjUil4FZAG0HL0I0RE48uw_DbtgJ5FV";
+const supabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+const defaults={name:"",email:"",avatar:"🐱",photo:"",avatar_path:null,points:0,solved:0,streak:0,best_streak:0,level:1};
+let user={...defaults};
+let puzzle={answer:10,hint:"النمط يزيد بمقدار 2 كل مرة."};
+let chosenAvatar="🐱";
+let currentSession=null;
+function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2600)}
+function setAuthMessage(t,isError=false){$("authMessage").textContent=t;$("authMessage").style.color=isError?"#c14e32":"#81766d"}
+function render(){
+ $("points").textContent=user.points;$("solved").textContent=user.solved;$("streak").textContent=user.streak;$("level").textContent="المستوى "+user.level;
+ $("hello").textContent=user.name?"أهلاً، "+user.name+" 👋":"أهلاً بك في عالم التحديات";
+ $("loginBtn").classList.toggle("hidden",!!currentSession);$("profileBtn").classList.toggle("hidden",!currentSession);
+ $("profileName").textContent=user.name||"ضيف Talab";
+ $("avatarView").innerHTML=user.photo?'<img alt="صورة الملف الشخصي" src="'+user.photo+'">':user.avatar;
+ $("badges").innerHTML=(user.solved>=1?'<span class="badge">🏅 حلّال الألغاز — أول لغز</span>':'<span class="badge">🌱 البداية — أول خطوة</span>')+(user.solved>=10?'<span class="badge">🧠 عقل لامع — 10 ألغاز</span>':'')+(user.streak>=5?'<span class="badge">🔥 سلسلة ذهبية — 5 متتالية</span>':'')+(user.points>=100?'<span class="badge">💎 جامع النقاط — 100 نقطة</span>':'');
+}
+async function loadProfile(){
+ if(!currentSession){const local=JSON.parse(localStorage.getItem("talab-user")||"{}");user={...defaults,...local};render();return}
+ const {data,error}=await supabase.from("profiles").select("*").eq("id",currentSession.user.id).single();
+ if(error){console.error(error);toast("تعذر تحميل الملف الشخصي: "+error.message);return}
+ user={...defaults,name:data.display_name||"",email:currentSession.user.email||"",avatar_path:data.avatar_path,points:data.points||0,solved:data.puzzles_solved||0,streak:0,best_streak:data.best_streak||0,level:data.level||1};
+ if(data.avatar_path){const {data:img}=await supabase.storage.from("talab-avatars").createSignedUrl(data.avatar_path,3600);user.photo=img?.signedUrl||""}
+ render();
+}
+async function saveProfileData(){
+ if(!currentSession){localStorage.setItem("talab-user",JSON.stringify(user));render();return}
+ const {error}=await supabase.from("profiles").update({display_name:user.name||"Talab User",avatar_path:user.avatar_path}).eq("id",currentSession.user.id);
+ if(error)throw error;
+}
+async function saveProgress(){
+ if(!currentSession){localStorage.setItem("talab-user",JSON.stringify(user));render();return}
+ const {error}=await supabase.from("profiles").update({points:user.points,puzzles_solved:user.solved,best_streak:user.best_streak,level:user.level}).eq("id",currentSession.user.id);
+ if(error){console.error(error);toast("تعذر حفظ الإنجاز على السحابة")}
+ render();
+}
+async function handleAuthState(session){
+ currentSession=session;
+ if(session){await loadProfile();$("authModal").classList.remove("show");toast("تم تسجيل الدخول بنجاح")}
+ else{user={...defaults};render()}
+}
+supabase.auth.onAuthStateChange((_event,session)=>{currentSession=session;setTimeout(()=>{if(session)loadProfile();else{user={...defaults};render()}},0)});
+async function initAuth(){
+ const {data,error}=await supabase.auth.getSession();
+ if(error){console.error(error);return}
+ currentSession=data.session;
+ await loadProfile();
+}
 function rand(a,b){return Math.floor(Math.random()*(b-a+1))+a}
-function newPuzzle(){let type=rand(0,4),a,b,seq,answer,formula,hint;if(type===0){a=rand(2,12);b=rand(2,7);seq=[a,a+b,a+2*b,a+3*b];answer=a+4*b;formula="f(n) = f(n−1) + "+b;hint="أضف "+b+" في كل مرة."}else if(type===1){a=rand(2,5);seq=[a,a*2,a*4,a*8];answer=a*16;formula="f(n) = f(n−1) × 2";hint="كل رقم يساوي ضعف الرقم السابق."}else if(type===2){a=rand(2,8);seq=[a*a,(a+1)**2,(a+2)**2,(a+3)**2];answer=(a+4)**2;formula="f(n) = n²";hint="دي مربعات أعداد متتالية."}else if(type===3){a=rand(1,5);b=rand(2,5);seq=[a,b,a+b,a+2*b,2*a+3*b];answer=3*a+5*b;formula="كل حد = مجموع الحدين السابقين";hint="اجمع آخر رقمين للحصول على الرقم التالي."}else{a=rand(2,6);seq=[a,a*a,a*a*a,(a+1)**3];answer=(a+2)**3;formula="مكعبات متتالية n³";hint="لاحظ المكعبات: n³ ثم (n+1)³."}puzzle={answer,hint};$("formula").textContent=formula;$("question").textContent=seq.join(" ، ")+" ، ؟";$("answer").value="";$("feedback").textContent="";$("feedback").className="feedback"}
-function check(){let val=$("answer").value;if(val===""){toast("اكتب إجابتك الأول!");return}if(Number(val)===puzzle.answer){user.points+=10+user.streak*2;user.solved++;user.streak++;if(user.solved%5===0)user.level++;$("feedback").textContent="إجابة صحيحة! التعلب فخور بيك 🎉";$("feedback").className="feedback ok";save();setTimeout(newPuzzle,950)}else{user.streak=0;$("feedback").textContent="مش هي دي! جرّب تاني أو اطلب تلميح."; $("feedback").className="feedback no";save()}}
-$("checkBtn").onclick=check;$("answer").addEventListener("keydown",e=>{if(e.key==="Enter")check()});$("hintBtn").onclick=()=>$("feedback").textContent="💡 "+puzzle.hint;$("skipBtn").onclick=newPuzzle;$("loginBtn").onclick=()=>$("authModal").classList.add("show");$("closeAuth").onclick=()=>$("authModal").classList.remove("show");$("saveAccount").onclick=()=>{let n=$("userName").value.trim();if(!n){toast("اكتب اسمك للمتابعة");return}user.name=n;user.email=$("userEmail").value.trim();save();$("authModal").classList.remove("show");toast("تم إنشاء ملفك التجريبي على هذا الجهاز")};$("googleDemo").onclick=()=>toast("تسجيل Google الحقيقي يحتاج إعداد OAuth وخادم مصادقة.");
-$("profileBtn").onclick=()=>$("profileModal").classList.add("show");$("editProfile").onclick=()=>$("profileModal").classList.add("show");$("closeProfile").onclick=()=>$("profileModal").classList.remove("show");$("avatarChoices").onclick=e=>{let b=e.target.closest("button");if(b){chosenAvatar=b.textContent;$("avatarView").textContent=chosenAvatar}};$("avatarUpload").onchange=e=>{let f=e.target.files[0];if(f){let r=new FileReader();r.onload=()=>{user.photo=r.result;$("avatarView").innerHTML='<img alt="معاينة الصورة" src="'+r.result+'">'};r.readAsDataURL(f)}};$("saveProfile").onclick=()=>{user.name=$("newName").value.trim()||user.name;user.avatar=chosenAvatar;save();$("profileModal").classList.remove("show");toast("تم حفظ تخصيص الملف")};$("profileModal").addEventListener("click",e=>{if(e.target===$("profileModal"))$("profileModal").classList.remove("show")});$("authModal").addEventListener("click",e=>{if(e.target===$("authModal"))$("authModal").classList.remove("show")});$("newName").value=user.name;render();newPuzzle();
+function newPuzzle(){
+ let type=rand(0,4),a,b,seq,answer,formula,hint;
+ if(type===0){a=rand(2,12);b=rand(2,7);seq=[a,a+b,a+2*b,a+3*b];answer=a+4*b;formula="f(n) = f(n−1) + "+b;hint="أضف "+b+" في كل مرة."}
+ else if(type===1){a=rand(2,5);seq=[a,a*2,a*4,a*8];answer=a*16;formula="f(n) = f(n−1) × 2";hint="كل رقم يساوي ضعف الرقم السابق."}
+ else if(type===2){a=rand(2,8);seq=[a*a,(a+1)**2,(a+2)**2,(a+3)**2];answer=(a+4)**2;formula="f(n) = n²";hint="دي مربعات أعداد متتالية."}
+ else if(type===3){a=rand(1,5);b=rand(2,5);seq=[a,b,a+b,a+2*b,2*a+3*b];answer=3*a+5*b;formula="كل حد = مجموع الحدين السابقين";hint="اجمع آخر رقمين للحصول على الرقم التالي."}
+ else{a=rand(2,6);seq=[a,a*a,a*a*a,(a+1)**3];answer=(a+2)**3;formula="مكعبات متتالية n³";hint="لاحظ المكعبات: n³ ثم (n+1)³."}
+ puzzle={answer,hint};$("formula").textContent=formula;$("question").textContent=seq.join(" ، ")+" ، ؟";$("answer").value="";$("feedback").textContent="";$("feedback").className="feedback";
+}
+async function check(){
+ let val=$("answer").value;if(val===""){toast("اكتب إجابتك الأول!");return}
+ if(Number(val)===puzzle.answer){
+  user.points+=10+user.streak*2;user.solved++;user.streak++;user.best_streak=Math.max(user.best_streak,user.streak);if(user.solved%5===0)user.level++;
+  $("feedback").textContent="إجابة صحيحة! التعلب فخور بيك 🎉";$("feedback").className="feedback ok";
+  await saveProgress();setTimeout(newPuzzle,950);
+ }else{user.streak=0;$("feedback").textContent="مش هي دي! جرّب تاني أو اطلب تلميح.";$("feedback").className="feedback no";render()}
+}
+$("checkBtn").onclick=check;$("answer").addEventListener("keydown",e=>{if(e.key==="Enter")check()});
+$("hintBtn").onclick=()=>$("feedback").textContent="💡 "+puzzle.hint;$("skipBtn").onclick=newPuzzle;
+$("loginBtn").onclick=()=>{$("authModal").classList.add("show");setAuthMessage("سجّل الدخول أو أنشئ حسابًا جديدًا.")};
+$("closeAuth").onclick=()=>$("authModal").classList.remove("show");
+$("saveAccount").onclick=async()=>{
+ const name=$("userName").value.trim(),email=$("userEmail").value.trim(),password=$("userPassword").value;
+ if(!name||!email||password.length<6){setAuthMessage("اكتب الاسم والبريد وكلمة مرور من 6 أحرف على الأقل.",true);return}
+ setAuthMessage("جارٍ إنشاء الحساب...");
+ const {data,error}=await supabase.auth.signUp({email,password,options:{data:{name},emailRedirectTo:location.origin+location.pathname}});
+ if(error){setAuthMessage(error.message,true);return}
+ if(data.session){currentSession=data.session;await loadProfile();$("authModal").classList.remove("show");toast("تم إنشاء الحساب")}
+ else setAuthMessage("تم إنشاء الحساب. افتح بريدك وأكّد التسجيل، ثم سجّل الدخول.");
+};
+$("emailLogin").onclick=async()=>{
+ const email=$("userEmail").value.trim(),password=$("userPassword").value;
+ if(!email||!password){setAuthMessage("اكتب البريد الإلكتروني وكلمة المرور.",true);return}
+ setAuthMessage("جارٍ تسجيل الدخول...");
+ const {data,error}=await supabase.auth.signInWithPassword({email,password});
+ if(error){setAuthMessage(error.message,true);return}
+ currentSession=data.session;await loadProfile();$("authModal").classList.remove("show");toast("أهلاً بعودتك!");
+};
+$("googleDemo").onclick=async()=>{
+ setAuthMessage("جارٍ فتح تسجيل Google...");
+ const {error}=await supabase.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});
+ if(error)setAuthMessage(error.message,true);
+};
+$("profileBtn").onclick=()=>$("profileModal").classList.add("show");$("editProfile").onclick=()=>$("profileModal").classList.add("show");
+$("closeProfile").onclick=()=>$("profileModal").classList.remove("show");
+$("avatarChoices").onclick=e=>{let b=e.target.closest("button");if(b){chosenAvatar=b.textContent;user.avatar=chosenAvatar;user.photo="";$("avatarView").textContent=chosenAvatar}};
+$("avatarUpload").onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ if(!currentSession){toast("سجّل الدخول أولاً لرفع صورة إلى حسابك");e.target.value="";return}
+ if(file.size>2*1024*1024){toast("حجم الصورة يجب ألا يتجاوز 2MB");e.target.value="";return}
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)){toast("استخدم صورة JPG أو PNG أو WebP");e.target.value="";return}
+ const path=currentSession.user.id+"/"+Date.now()+"-"+file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+ const {error}=await supabase.storage.from("talab-avatars").upload(path,file,{upsert:true,contentType:file.type});
+ if(error){toast("تعذر رفع الصورة: "+error.message);return}
+ user.avatar_path=path;
+ const {data}=await supabase.storage.from("talab-avatars").createSignedUrl(path,3600);user.photo=data?.signedUrl||"";$("avatarView").innerHTML=user.photo?'<img alt="معاينة الصورة" src="'+user.photo+'">':user.avatar;
+};
+$("saveProfile").onclick=async()=>{
+ const n=$("newName").value.trim();if(n)user.name=n;
+ try{await saveProfileData();$("profileModal").classList.remove("show");toast("تم حفظ الملف الشخصي")}catch(e){toast("تعذر حفظ الملف: "+e.message)}
+};
+$("logoutBtn").onclick=async()=>{const {error}=await supabase.auth.signOut();if(error){toast(error.message);return}currentSession=null;user={...defaults};render();$("profileModal").classList.remove("show");toast("تم تسجيل الخروج")};
+$("profileModal").addEventListener("click",e=>{if(e.target===$("profileModal"))$("profileModal").classList.remove("show")});
+$("authModal").addEventListener("click",e=>{if(e.target===$("authModal"))$("authModal").classList.remove("show")});
+(async()=>{await initAuth();$("newName").value=user.name||"";chosenAvatar=user.avatar||"🐱";newPuzzle()})();
 </script></body></html>
